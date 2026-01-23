@@ -1,0 +1,27 @@
+import { defineConfig } from "vite";
+import { resolve } from "path";
+import { ViteImageOptimizer } from "vite-plugin-image-optimizer";
+
+export default defineConfig ({
+    build: {
+        rollupOptions: {
+            input:  {
+                main: resolve(__dirname, "index.html"),
+                bilder: resolve(__dirname, "bilder.html"),
+                arbetsprocess: resolve(__dirname, "arbetsprocess.html")
+            }
+        }
+    },
+    plugins: [
+        ViteImageOptimizer({
+            webp: {
+                qaulity: 70
+            },
+            avif: {
+                qaulity: 60
+            }
+
+
+        })
+    ]
+});
