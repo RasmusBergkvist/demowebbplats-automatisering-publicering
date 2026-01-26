@@ -14,11 +14,15 @@ export default defineConfig ({
     },
     plugins: [
         ViteImageOptimizer({
+
+            jpg: {
+                quality: 75
+            },
             webp: {
-                qaulity: 70
+                quality: 70
             },
             avif: {
-                qaulity: 60
+                quality: 60
             }
 
 
