@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="Sv">
+<html lang="sv">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,22 +16,25 @@
     <div class="container">
       <header>
         <h1>Demowebbplats</h1>
-        <nav>
+        <nav class="menu" id="menu">
           <ul>
             <li><a href="/" class="nav-link">Startsidan</a></li>
             <li><a href="/bilder" class="nav-link">Bilder</a></li>
-            <li><a href="/arbetsprocess" class="nav-link">Arbetsprocess</a></li>
+            <li><a href="/arbetsprocess"class="nav-link">Arbetsprocess</a></li>
           </ul>
         </nav>
+          <!-- Mobilmeny (Hambugermeny) som visas vid 720 px eller mindre-->
+            <button id="mobile-menu" class="mobile-menu-button"
+             aria-label="Öppna webbplastens navigationsmeny">&#9776;</button>
       </header>
       <main>
-        <section class="section-images">
+        <section class="image-page">
           <h2>Bilder</h2>
           <p>
-            Dessa fem bildsfilstorlek har optimtimerats vid publising av
-            webbplatsen.
+            Dessa fem bildsfilstorlek har optimerats vid publising av
+            webbplatsen. Klicka för att förstora bilderna. 
           </p>
-
+          <a href="/lake.webp" target="_blank" rel="noopener noreferrer">
             <img
               src="/lake.webp"
               alt="En sjö med klart blått vatten en varm sommardag. I förgrunden syns en stenig botten och i bakgruden syns skog och berg."
@@ -39,7 +42,9 @@
               height="2000"
               loading="lazy"
             />
-  
+            </a>
+
+            <a href="/backhoppning.webp" target="_blank" rel="noopener noreferrer">
             <img
               src="/backhoppning.webp"
               alt="Backhoppningsbacken i Garmisch-Partenkirchen omgiven av grönska under en solig sommardag"
@@ -47,8 +52,9 @@
               height="2000"
               loading="lazy"
             />
+            </a>
 
-
+          <a href="/vattendrag.webp" target="_blank" rel="noopener noreferrer">
           <img
             src="/vattendrag.webp"
             alt="Vattendrag med kristallklart bergsvatten i Garmisch-Partenkirchen, med berg och backhoppningsanläggning i bakgrunden."
@@ -56,6 +62,9 @@
             height="2000"
             loading="lazy"
           />
+          </a>
+
+          <a href="/stuga.avif" target="_blank" rel="noopener noreferrer">
           <img
             src="/stuga.avif"
             alt="En stuga på en kulle med Alperna i bakgrunden och en grön äng i förgrunden."
@@ -63,14 +72,17 @@
             height="2000"
             loading="lazy"
           />
+          </a>
 
+          <a href="/train.avif" target="_blank" rel="noopener noreferrer">
           <img
             src="/train.avif"
-            alt="Bergståg på en perrong i Alperna en  sommardag."
+            alt="Bergståg på en perrong i Alperna en sommardag."
             width="2000"
             height="2000"
             loading="lazy"
           />
+          </a>
         </section>
       </main>
       <footer>

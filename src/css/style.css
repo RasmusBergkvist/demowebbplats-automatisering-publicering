@@ -4,15 +4,9 @@
   box-sizing: border-box;
 }
 
-body,
-html {
-  height: 100%;
-  width: auto;
-}
 
 body {
   max-width: 960px;
-  min-height: 100vh;
   font-family: Roboto, sans-serif;
   background-color: #edf0f7;
   margin: 0 auto;
@@ -48,10 +42,20 @@ li {
   background-color: #546e7a;
 }
 
-
+.mobile-menu-button {
+  display: none;
+  justify-self: end; /* Menyknappen lägger sig till höge */
+  color: white;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  margin-right: 1rem;
+  margin-bottom: 1.5rem;
+}
 
 main {
   margin: 0 auto;
+  min-height: 100vh;
   padding: 4rem;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
 }
@@ -65,26 +69,24 @@ main p {
   margin: 0 auto;
 }
 
-.section-images {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1rem;
+
+
+.image-page h2,
+.image-page p {
+  text-align: center;
+  margin: 0 auto;
+  padding-bottom: 0.5rem;
+  max-width: 60ch;
 }
-
-.section-images h2,
-.section-images p {
-  flex-basis: 100%;
-  max-width: 700px;
-
-}
-
 
 img {
-  max-width: 40%;
+  display: block;
+  margin: 0 auto;
+  max-width: 70%;
   height: auto;
+  padding: 0.5rem;
+  
 }
-
 
 footer {
   display: flex;
@@ -93,4 +95,36 @@ footer {
   background-color: #607d8b;
   color: white;
   padding-left: 1rem;
+}
+
+@media screen and (max-width: 720px) {
+  .mobile-menu-button {
+    display: block; /* visar mobilmenyn */
+  }
+
+  .menu {
+    display: none; /* döljer listmenyn */
+  }
+
+  .menu.active {
+    display: block; /* aktiverar mobilmenyn och staplar länkarna */
+    position: absolute;
+    top: 80px; 
+    right: 0;
+  }
+
+  .menu li {
+    display: block;
+    margin: 0;
+  }
+
+  .menu.active a {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-link {
+    border-radius: 0;
+  }
 }

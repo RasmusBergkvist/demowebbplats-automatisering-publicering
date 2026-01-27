@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="Sv">
+<html lang="sv">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,13 +16,16 @@
     <div class="container">
       <header class="header">
         <h1>Demowebbplats</h1>
-        <nav>
+        <nav class="menu" id="menu">
           <ul>
             <li><a href="/" class="nav-link">Startsidan</a></li>
             <li><a href="/bilder" class="nav-link">Bilder</a></li>
             <li><a href="/arbetsprocess"class="nav-link">Arbetsprocess</a></li>
           </ul>
         </nav>
+          <!-- Mobilmeny (Hambugermeny) som visas vid 720 px eller mindre-->
+            <button id="mobile-menu" class="mobile-menu-button"
+             aria-label="Öppna webbplastens navigationsmeny">&#9776;</button>
       </header>
       <main>
           <section class="section-index">
