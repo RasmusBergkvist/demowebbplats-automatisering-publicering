@@ -64,9 +64,16 @@ main p {
   margin-top: 0.5rem;
 }
 
-.section-index {
+.section-index,
+.process-page {
   max-width: 70ch;
   margin: 0 auto;
+}
+
+.section-index img {
+  max-width: 100%;
+  height: auto;
+  padding-bottom: 0.5rem;
 }
 
 
@@ -79,7 +86,7 @@ main p {
   max-width: 60ch;
 }
 
-img {
+.image-page img {
   display: block;
   margin: 0 auto;
   max-width: 70%;

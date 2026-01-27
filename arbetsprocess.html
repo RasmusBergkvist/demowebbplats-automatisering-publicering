@@ -20,17 +20,50 @@
           <ul>
             <li><a href="/" class="nav-link">Startsidan</a></li>
             <li><a href="/bilder" class="nav-link">Bilder</a></li>
-            <li><a href="/arbetsprocess"class="nav-link">Arbetsprocess</a></li>
+            <li><a href="/arbetsprocess" class="nav-link">Arbetsprocess</a></li>
           </ul>
         </nav>
-          <!-- Mobilmeny (Hambugermeny) som visas vid 720 px eller mindre-->
-            <button id="mobile-menu" class="mobile-menu-button"
-             aria-label="Öppna webbplastens navigationsmeny">&#9776;</button>
+        <!-- Mobilmeny (Hambugermeny) som visas vid 720 px eller mindre-->
+        <button
+          id="mobile-menu"
+          class="mobile-menu-button"
+          aria-label="Öppna webbplastens navigationsmeny"
+        >
+          &#9776;
+        </button>
       </header>
       <main>
+        <section class="process-page">
         <h2>Arbetsprocess</h2>
-        <p>Beskrivning av sidan</p>
+        <p>
+          Till optimering av bilder och kod används npm-paketen Vite, Vite
+          Image Optimizer och Sharp. Under utvecklingsprocessen hanteras webbplatsens
+          filer lokalt och versionshanteras med Git, med koppling till ett
+          repository på GitHub. Utvecklingen har skett i en development-branch,
+          som mergas till main när webbplatsen slutligen ska publiceras.
+        </p>
+        <p>
+          Inställningarna för bildoptimeringen är satta till 65 % för WebP och 50 % 
+          för AVIF via vite.config.js, vilket gav ett bra resultat utan att bilderna tappar kvalitet. 
+          Vid publicering av webbplatsen genom npm run build minifieras CSS- och JavaScript-filerna, 
+          där kommentarer och onödiga mellanrum tas bort som webbläsaren inte behöver, och koden
+          sammanfogas till en rad per fil. Filerna kopieras automatiskt till
+          dist-mappen, där alla publiceringsfiler samlas.
+        </p>
+        <p>
+          Webbplatsen är publicerad på Netlify med koppling till GitHub. Detta
+          innebär att när ändringar, till exempel nya bilder eller uppdaterad
+          kod, pushas till GitHub uppdateras webbplatsen automatiskt även på
+          Netlify. Webbläsaren laddar då om de filer som har ändrats, vilket
+          innebär att en live reload sker av webbplatsen.
+        </p>
+        <p>
+          Resultatet visar att de optimerade bilderna har minskat i storlek med
+          cirka 88 %, från ungefär 18 MB till 1,6 MB. Även HTML-, JavaScript-
+          och CSS-filerna har minskat i storlek.
+        </p>
       </main>
+      </section>
       <footer>
         <p>Av: Rasmus Bergkvist, 2026</p>
       </footer>
